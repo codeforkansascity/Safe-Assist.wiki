@@ -1,0 +1,1 @@
+This page will host some instructions for installing homestead and configuring a development copy of our app. I'm shooting for 7/15 for this document.
