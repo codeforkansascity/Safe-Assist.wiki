@@ -15,6 +15,7 @@ Next, clone the safe assist repository using either a [GUI client](https://git-s
 Continue following the homestead installation instructions up to the "configuring shared folders" section. Make sure that under "folders" the "laravel-src" folder from your Safe-Assist clone is linked to /home/vagrant/safeassist. Also Make sure safeassist.app is linked to /home/vagrant/safeassist/public under "sites". Finally, list "safeassist" under databases. 
 
 As an example, here is my Homestead.yaml file:
+
     ---
     ip: "192.168.10.10"
     memory: 2048
