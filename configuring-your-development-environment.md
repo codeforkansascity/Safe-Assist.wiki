@@ -16,7 +16,7 @@ Continue following the homestead installation instructions up to the "configurin
 
 As an example, here is my Homestead.yaml file:
 
-> ---
+---
 ip: "192.168.10.10"
 memory: 2048
 cpus: 1
