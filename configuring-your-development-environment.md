@@ -42,4 +42,4 @@ As an example, here is my Homestead.yaml file:
         - key: APP_ENV
           value: local
 
-Finish the configuration instructions by updating your hosts file.
+Finish the configuration instructions by updating your hosts file (using safeassist.app instead of homestead.app).
