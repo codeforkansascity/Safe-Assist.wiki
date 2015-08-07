@@ -41,3 +41,5 @@ As an example, here is my Homestead.yaml file:
     variables:
         - key: APP_ENV
           value: local
+
+Finish the configuration instructions by updating your hosts file.
