@@ -72,6 +72,8 @@ Now create a file in this folder (either from the vagrant VM or with your editor
     MAIL_PASSWORD=null
     MAIL_ENCRYPTION=null
 
-## Finished!
+## Load a database
 
-From your host OS, you should now be able to open a browser and visit "http://safeassist.app" to test the application. Now, in order to properly test it, you'll need to load a schema and perhaps some test data in to the database... (coming soon)
+From your host OS, you should now be able to open a browser and visit "http://safeassist.app" to test the application. Now, in order to properly test it, you'll need to load a schema and perhaps some test data in to the database. Currently we have only the schema to load (though some additional sql files with test data will be developed). From the command-line from the guest OS in vagrant, run the commmand "mysql -u homestead -p". Then the password should be "secret", or whatever username/password combination you used in your .env file. Next type "use safeassist;" to switch to the safeassist database. Now copy/paste the contents of the SQL file you wish to load (model/database_schema.sql contains the bare schema with no test data). 
+
+When you are finished, use the "vagrant destroy" command to take down the virtual machine. You can start it up again later with "vagrant up", but you will also then have to reload the database. Please note that any data stored in the database during your testing session will have been destroyed unless you back it up. 
