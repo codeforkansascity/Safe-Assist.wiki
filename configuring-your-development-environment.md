@@ -74,4 +74,4 @@ Now create a file in this folder (either from the vagrant VM or with your editor
 
 ## Finished!
 
-Now, in order to test your code, you'll need to load data in to the database... (coming soon)
+From your host OS, you should now be able to open a browser and visit "http://safeassist.app" to test the application. Now, in order to properly test it, you'll need to load a schema and perhaps some test data in to the database... (coming soon)
