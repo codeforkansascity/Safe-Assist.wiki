@@ -43,3 +43,35 @@ As an example, here is my Homestead.yaml file:
           value: local
 
 Finish the configuration instructions by updating your hosts file (using safeassist.app instead of homestead.app).
+
+## Download assets for laravel
+
+Next, start up the vagrant VM ("vagrant up" from the command-line) and connect to it ("vagrant ssh", or follow the instructions for windows on the installation page). Change directories to safeassist ("cd safeassist") and the run the "composer install" command. Wait until it completes.
+
+## Provide the environment file
+
+Now create a file in this folder (either from the vagrant VM or with your editor of choice on the host OS side) called ".env". This will contain the configuration for Safe-Assist. Below is a sample .env file you can use:
+
+    APP_ENV=local
+    APP_DEBUG=true
+    APP_KEY=wqhf2JWr5UfJCbmAPOmqzOoP1x38Ho4e
+    
+    DB_HOST=localhost
+    DB_DATABASE=safeassist
+    DB_USERNAME=homestead
+    DB_PASSWORD=secret
+    
+    CACHE_DRIVER=file
+    SESSION_DRIVER=file
+    QUEUE_DRIVER=sync
+    
+    MAIL_DRIVER=smtp
+    MAIL_HOST=mailtrap.io
+    MAIL_PORT=2525
+    MAIL_USERNAME=null
+    MAIL_PASSWORD=null
+    MAIL_ENCRYPTION=null
+
+## Finished!
+
+Now, in order to test your code, you'll need to load data in to the database... (coming soon)
