@@ -1,6 +1,6 @@
 # Glossary
 
-* Administrator
-* Agent
-* Consumer
-* User
+* [[Administrator]]
+* [[Agent]]
+* [[Consumer]]
+* [[User]]
