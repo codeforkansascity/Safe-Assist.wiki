@@ -1,4 +1,4 @@
-### Terms
+## Terms
 
 * [[Administrator]]
 * [[Agent]]
