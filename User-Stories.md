@@ -1,3 +1,3 @@
 #User Stories#
 
-[enrollment story]
+[[enrollment-user-story]]
