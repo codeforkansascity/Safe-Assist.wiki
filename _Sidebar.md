@@ -1,0 +1,1 @@
+Expand our requirements analysis by creating or editing [[User Stories]] or creating a new [issue](https://github.com/codeforkansascity/Safe-Assist/issues) you see resulting from them.
