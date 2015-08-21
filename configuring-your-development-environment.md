@@ -4,7 +4,7 @@ SafeAssist is built on top of the Laravel PHP MVC framework.
 
 ## Download Necessary Tools
 
-SafeAssist is developed through an instance of the [Laravel Homestead virtual machine](http://laravel.com/docs/5.1/homestead), so your first step will be to get an instance of this VM running. Visit the link above and follow the instructions up to the point which reads "Cloning the Homestead Repository".
+SafeAssist is developed through an instance of the [Laravel Homestead virtual machine](http://laravel.com/docs/5.1/homestead), so your first step will be to get an instance of this VM running. Visit the link above and follow the instructions up to the point which reads "Cloning the Homestead Repository". If you're using Windows, you can access a terminal by going to the start menu and selecting "run" and typing "cmd" (or in windows 10, by typing "cmd" in the search bar).
 
 ## Clone SafeAssist
 
