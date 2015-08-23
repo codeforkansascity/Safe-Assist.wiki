@@ -1,6 +1,6 @@
 # How to Configure your Development Environment for SafeAssist
 
-SafeAssist is built on top of the Laravel PHP MVC framework. 
+SafeAssist is built on top of the Laravel PHP MVC framework. The instructions below (including links) assume some familiarity with using a UNIX command-line. If you understand how to use basic commands like "cd", you should be fine. 
 
 ## Download Necessary Tools
 
