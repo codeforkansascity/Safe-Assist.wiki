@@ -12,7 +12,7 @@ Next, clone the safe assist repository using either a [GUI client](https://git-s
 
 ## Configure Homestead
 
-Continue following the homestead installation instructions up to the "configuring shared folders" section. Make sure that under "folders" the "laravel-src" folder from your Safe-Assist clone is linked to /home/vagrant/safeassist. Also Make sure safeassist.app is linked to /home/vagrant/safeassist/public under "sites". Finally, list "safeassist" under databases. 
+Continue following the homestead installation instructions up to the "configuring shared folders" section. Make sure that under "folders" the "laravel-src" folder from your Safe-Assist clone is linked to /home/vagrant/safeassist. Also Make sure safeassist.app is linked to /home/vagrant/safeassist/public under "sites". Finally, list "safeassist" under databases. If you're using windows, use the git method to download homestead, enter the new "Homestead" directory, and run additional commands from there (including "bash init.sh", and in later steps "vagrant up", etc).
 
 As an example, here is my Homestead.yaml file:
 
@@ -42,7 +42,7 @@ As an example, here is my Homestead.yaml file:
         - key: APP_ENV
           value: local
 
-Finish the configuration instructions by updating your hosts file (using safeassist.app instead of homestead.app).
+Finish the configuration instructions by updating your hosts file (using safeassist.app instead of homestead.app). If you're on windows, use [these instructions](http://www.sysprobs.com/how-to-edit-host-file-in-windows-8-1-8) to edit the hosts file. 
 
 ## Download assets for laravel
 
